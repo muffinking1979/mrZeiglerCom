@@ -7,7 +7,7 @@ export const profile = {
   school: 'Bowsher High School',
   location: 'Toledo, OH',
   tagline: 'Helping students find the logic — and the beauty — hiding inside every problem.',
-  email: 'mr.zeigler@example.com',
+  email: 'mzeigler@tps.org',
   portrait: '/images/mrzeigler.jpg',
   classroomPhoto: '/images/classroom.jpg',
   socials: [
@@ -19,24 +19,24 @@ export const profile = {
 
 export const about = {
   paragraphs: [
-    'I’ve been teaching math for seventeen years, and I still get a jolt every time a student’s face goes from “I don’t get it” to “oh — OH” in the middle of a problem. That moment is the reason I do this job.',
-    'Before teaching, I spent four years as a civil engineer, double-checking load calculations that nobody ever thanked me for. I realized the part of the job I actually loved was explaining the math to the new hires — so I traded blueprints for lesson plans and never looked back.',
-    'My classroom runs on think-pair-share, error analysis, and a very large supply of whiteboard markers. I believe every student can learn to do math, that a wrong answer is data, and that “I don’t know yet” is a complete sentence.',
-    'Outside school I coach the Bowsher Mathletes, do the crossword and KenKen every morning before first bell, volunteer as a tax-season tutor at the public library, and make a mean batch of Saturday pancakes.',
-  ],
+    'I’ve been teaching math for seventeen years, and I still get a jolt every time a student’s face goes from “I don’t get it” to “oh — OH” in the middle of a problem. That moment is the reason I do this job.', 
+    'My classroom runs on think-pair-share, error analysis, and a very large supply of colored pencils. I believe every student can learn to do math, that a wrong answer is data, and that “I don’t know yet” is a complete sentence.',
+    'Outside school I spend time with my awesome wife and our two amazing boys, do the mini-crossword and Wordle every morning before first bell, and make a mean batch of Saturday pancakes.',
+  ]
+,
   stats: [
     { value: '17', label: 'Years teaching' },
     { value: '2,200+', label: 'Students taught' },
-    { value: '91%', label: 'Ohio State Test pass rate' },
-    { value: '4×', label: 'Regional Math League champions' },
+    { value: '91%', label: 'Student success rate' },
+    { value: '4×', label: 'Bowsher High School Computer Coordinator' },
   ],
   facts: [
     { icon: '🎓', label: 'M.Ed., Curriculum & Instruction' },
     { icon: '📐', label: 'B.S., Mathematics' },
-    { icon: '🏆', label: 'District Teacher of the Year, 2023' },
+    { icon: '🏆', label: 'Landon W\'s favorite teacher, 2023' },
     { icon: '☕', label: 'Runs on cold brew' },
-    { icon: '🧩', label: 'Advisor, Bowsher Mathletes' },
-    { icon: '🔢', label: 'Can recite pi to 50 digits (has been tested)' },
+    { icon: '🧩', label: 'Former Anime Club Advisor' },
+    { icon: '🔢', label: 'Can recite pi to 7 digits (has been tested)' },
   ],
 }
 
@@ -66,7 +66,7 @@ export const currentCourses = [
   {
     code: 'MATH 205',
     name: 'Geometry Honors',
-    level: 'Grades 9–10',
+    level: 'Grades 10–11',
     periods: 'Period 5',
     room: 'Room 1317',
     image: '/images/course-geometry-honors.svg',
@@ -78,7 +78,7 @@ export const currentCourses = [
     code: 'MATH 450',
     name: 'Statistics and Analysis',
     level: 'Grades 11–12',
-    periods: 'Periods 4',
+    periods: 'Period 4',
     room: 'Room 1317',
     image: '/images/course-stats.svg',
     description:
@@ -197,60 +197,8 @@ export const blogPosts = [
   },
 ]
 
-export const pastClasses = [
-  {
-    years: '2021 – 2025',
-    name: 'Functions and Trigonometry',
-    school: 'Woodward High School',
-    description: 'An upper-level elective bridging Algebra II and Pre-Calc, built around modeling real-world periodic and exponential behavior. Retired when Bowsher’s schedule brought Pre-Calc back into that slot.',
-  },
-  {
-    years: '2018 – 2021',
-    name: 'Algebra II',
-    school: 'Woodward High School',
-    description: 'The traditional sophomore/junior sequence: polynomials, rational functions, logarithms, and conics. Taught four sections a year for three years running.',
-  },
-  {
-    years: '2014 – 2018',
-    name: 'Transitional Geometry',
-    school: 'Scott High School',
-    description: 'A support-paced geometry course for students who needed an extra semester to build confidence before the standard track. Small classes, a lot of patience, and some of my favorite “aha” moments.',
-  },
-  {
-    years: '2011 – 2014',
-    name: 'Algebra I',
-    school: 'East Broadway Middle School',
-    description: 'My very first classroom: eighth graders meeting variables for the first time. Where I learned that “why do we need to know this” is a question worth actually answering.',
-  },
-]
-
-export const projects = [
-  { title: 'Statistics & Analysis Course', author: 'Bowsher Math Dept, 2026', image: '/images/statisticsProject.jpg', blurb: 'Co-wrote the district’s new Statistics & Analysis curriculum from scratch, built around real, messy public datasets instead of textbook examples.' },
-  { title: 'Bowsher Mathletes', author: 'Toledo Public Schools, 2025', image: '/images/mathCompetitionProject.jpg', blurb: 'Founded the school’s first competition math team from a roster of six students. Three years later, we’re a regular at regionals.' },
-  { title: 'Algebra Readiness Program', author: 'Toledo Public Schools, 2023', image: '/images/algebraReadinessProject.jpg', blurb: 'Designed a summer bridge program for incoming freshmen who tested below grade level in math. Piloted district-wide across three TPS schools.' },
-  { title: 'Proof-Writing Workshop', author: 'Ohio Math Educators Conf., 2024', image: '/images/geometryProofProject.jpg', blurb: 'Led a professional-development workshop for fellow teachers on making two-column proofs less terrifying for freshmen.' },
-]
-
-export const testimonials = [
-  {
-    quote: 'He’s the teacher other teachers send their own kids to. That tells you everything.',
-    name: 'Dana Whitfield',
-    role: 'Math Department Chair, Bowsher HS',
-  },
-  {
-    quote: 'Every new hire in our department gets paired with him for a reason. He makes hard material sound obvious.',
-    name: 'Marcus Reyes',
-    role: 'Principal, Bowsher HS',
-  },
-  {
-    quote: 'I’ve co-taught with a lot of people. Nobody makes a whiteboard proof feel like a group sport quite like he does.',
-    name: 'Priya Anand',
-    role: 'Geometry Co-Teacher, Bowsher HS',
-  },
-]
 
 export const officeHours = [
-  { day: 'Tuesday', time: '3:00 – 4:00 PM', place: 'Room 118' },
-  { day: 'Thursday', time: '7:15 – 7:45 AM', place: 'Room 118' },
+  
   { day: 'By appointment', time: 'Virtual', place: 'Email to schedule' },
 ]
