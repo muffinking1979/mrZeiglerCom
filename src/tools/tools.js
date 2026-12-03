@@ -25,4 +25,10 @@ export const tools = [
     icon: '⤢',
     blurb: 'Drag a shape and a center of dilation, enter any scale factor, and watch the image grow, shrink, or flip with exact coordinates.',
   },
+  {
+    slug: 'rotation-reflection-challenge',
+    name: 'Rotation / Reflection Challenge',
+    icon: '⟲',
+    blurb: 'Practice one reflection or rotation at a time: drag each vertex to where it lands, then check. Five in a row earns a badge.',
+  },
 ]

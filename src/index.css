@@ -2005,3 +2005,76 @@ h4 {
     overflow: visible;
   }
 }
+
+/* Fit the Rotation / Reflection Challenge into the page and the site theme (its own CSS stays untouched). */
+:root .rr-root {
+  --rr-ink: var(--text);
+  --rr-muted: var(--muted);
+  --rr-card: var(--surface);
+  --rr-line: var(--border);
+  background: none;
+  min-height: 0;
+  padding: 0;
+  font-family: inherit;
+}
+.rr-root .rr-header h1 {
+  display: none; /* the page heading already names the tool */
+}
+.rr-root .rr-header:not(:has(> :nth-child(2))) {
+  display: none; /* on the category picker the header holds only the title */
+}
+.rr-root .rr-header,
+.rr-root .rr-board-wrap,
+.rr-root .rr-panel,
+.rr-root .rr-level-card {
+  border: 1px solid var(--border);
+  box-shadow: none;
+}
+.rr-root .rr-level-card {
+  color: var(--text);
+}
+.rr-root .rr-steps li,
+.rr-root .rr-task,
+.rr-root .rr-btn:not(.rr-btn-primary) {
+  background: var(--bg-alt);
+}
+.rr-root .rr-step-num,
+.rr-root .rr-task-icon {
+  color: var(--bg);
+}
+:root[data-theme='dark'] .rr-root,
+:root:not([data-theme]) .rr-root {
+  --rr-blue: #60a5fa;
+}
+:root[data-theme='dark'] .rr-root .rr-steps li.rr-current,
+:root:not([data-theme]) .rr-root .rr-steps li.rr-current,
+:root[data-theme='dark'] .rr-root .rr-task.rr-current,
+:root:not([data-theme]) .rr-root .rr-task.rr-current {
+  background: rgba(225, 29, 72, 0.15);
+}
+:root[data-theme='dark'] .rr-root .rr-result-ok,
+:root:not([data-theme]) .rr-root .rr-result-ok {
+  background: rgba(34, 197, 94, 0.15);
+  color: #86efac;
+}
+:root[data-theme='dark'] .rr-root .rr-result-bad,
+:root:not([data-theme]) .rr-root .rr-result-bad {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+}
+:root[data-theme='dark'] .rr-root .rr-chip-orange,
+:root:not([data-theme]) .rr-root .rr-chip-orange {
+  background: rgba(249, 115, 22, 0.2);
+  color: #fdba74;
+}
+/* The badge is meant to be screenshotted, so it keeps its own light colors. */
+.rr-badge-card {
+  color: #0f172a;
+  --rr-ink: #0f172a;
+  --rr-muted: #475569;
+  --rr-line: #e2e8f0;
+  --rr-blue: #2563eb;
+}
+.rr-root .rr-badge-card .rr-btn:not(.rr-btn-primary) {
+  background: #fff;
+}
