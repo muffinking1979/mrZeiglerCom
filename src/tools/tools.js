@@ -37,4 +37,10 @@ export const tools = [
     icon: '⊕',
     blurb: 'Practice dilations with whole-number and fraction scale factors: drag each vertex to where it lands, then check. Five in a row earns a badge.',
   },
+  {
+    slug: 'name-that-transformation',
+    name: 'Name That Transformation',
+    icon: '?',
+    blurb: 'See a triangle and its image, then drag one, two, or three transformations into order to map one onto the other. Five in a row earns a badge.',
+  },
 ]
