@@ -14,7 +14,8 @@
     "sync:transformation-challenge": "node scripts/sync-transformation-challenge.mjs ../transformationMaker2",
     "sync:transformation-explorer": "node scripts/sync-transformation-explorer.mjs ../ReflectionRotationInvestigation",
     "sync:dilation-explorer": "node scripts/sync-dilation-explorer.mjs ../DilationExplorer",
-    "sync:rotation-reflection-challenge": "node scripts/sync-rotation-reflection-challenge.mjs ../RotationReflectionChallenge"
+    "sync:rotation-reflection-challenge": "node scripts/sync-rotation-reflection-challenge.mjs ../RotationReflectionChallenge",
+    "sync:dilation-challenge": "node scripts/sync-dilation-challenge.mjs ../dilationChallenge"
   },
   "dependencies": {
     "react": "^19.2.8",

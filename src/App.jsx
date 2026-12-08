@@ -15,6 +15,7 @@ import TransformationChallengePage from './pages/TransformationChallengePage'
 import TransformationExplorerPage from './pages/TransformationExplorerPage'
 import DilationExplorerPage from './pages/DilationExplorerPage'
 import RotationReflectionChallengePage from './pages/RotationReflectionChallengePage'
+import DilationChallengePage from './pages/DilationChallengePage'
 import NotFoundPage from './pages/NotFoundPage'
 
 // To add a page: create it in src/pages/, add a <Route> below, and (if it
@@ -133,6 +134,7 @@ export default function App() {
           <Route path="/tools/transformation-explorer" element={<TransformationExplorerPage />} />
           <Route path="/tools/dilation-explorer" element={<DilationExplorerPage />} />
           <Route path="/tools/rotation-reflection-challenge" element={<RotationReflectionChallengePage />} />
+          <Route path="/tools/dilation-challenge" element={<DilationChallengePage />} />
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="*" element={<NotFoundPage />} />

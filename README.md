@@ -86,6 +86,15 @@ npm run sync:rotation-reflection-challenge
 
 That replaces `src/tools/rotation-reflection-challenge/`; its theme overrides are also in `src/index.css`.
 
+The **Dilation Challenge** (`/tools/dilation-challenge`) is copied from the separate
+`dilationChallenge` project:
+
+```bash
+npm run sync:dilation-challenge
+```
+
+That replaces `src/tools/dilation-challenge/`; its theme overrides are also in `src/index.css`.
+
 ## Editing
 - **All text content:** `src/data.js` (about, courses, blog posts, past classes, projects, testimonials, office hours).
 - **Images:** placeholders live in `public/images/`. Drop in your own file (jpg/png/webp) and update the path in `src/data.js`.

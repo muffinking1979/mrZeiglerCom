@@ -2078,3 +2078,82 @@ h4 {
 .rr-root .rr-badge-card .rr-btn:not(.rr-btn-primary) {
   background: #fff;
 }
+
+/* Fit the Dilation Challenge into the page and the site theme (its own CSS stays untouched). */
+:root .dl-root {
+  --dl-ink: var(--text);
+  --dl-muted: var(--muted);
+  --dl-card: var(--surface);
+  --dl-line: var(--border);
+  background: none;
+  min-height: 0;
+  padding: 0;
+  font-family: inherit;
+}
+.dl-root .dl-header h1 {
+  display: none; /* the page heading already names the tool */
+}
+.dl-root .dl-header:not(:has(> :nth-child(2))) {
+  display: none; /* on the category picker the header holds only the title */
+}
+.dl-root .dl-header,
+.dl-root .dl-board-wrap,
+.dl-root .dl-panel,
+.dl-root .dl-level-card {
+  border: 1px solid var(--border);
+  box-shadow: none;
+}
+.dl-root .dl-level-card {
+  color: var(--text);
+}
+.dl-root .dl-steps li,
+.dl-root .dl-task,
+.dl-root .dl-btn:not(.dl-btn-primary) {
+  background: var(--bg-alt);
+}
+.dl-root .dl-step-num,
+.dl-root .dl-task-icon {
+  color: var(--bg);
+}
+:root[data-theme='dark'] .dl-root,
+:root:not([data-theme]) .dl-root {
+  --dl-blue: #60a5fa;
+}
+:root[data-theme='dark'] .dl-root .dl-steps li.dl-current,
+:root:not([data-theme]) .dl-root .dl-steps li.dl-current,
+:root[data-theme='dark'] .dl-root .dl-task.dl-current,
+:root:not([data-theme]) .dl-root .dl-task.dl-current {
+  background: rgba(225, 29, 72, 0.15);
+}
+:root[data-theme='dark'] .dl-root .dl-result-ok,
+:root:not([data-theme]) .dl-root .dl-result-ok {
+  background: rgba(34, 197, 94, 0.15);
+  color: #86efac;
+}
+:root[data-theme='dark'] .dl-root .dl-result-bad,
+:root:not([data-theme]) .dl-root .dl-result-bad {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+}
+:root[data-theme='dark'] .dl-root .dl-chip-orange,
+:root:not([data-theme]) .dl-root .dl-chip-orange {
+  background: rgba(249, 115, 22, 0.2);
+  color: #fdba74;
+}
+/* The badge is meant to be screenshotted, so it keeps its own light colors. */
+.dl-badge-card {
+  color: #0f172a;
+  --dl-ink: #0f172a;
+  --dl-muted: #475569;
+  --dl-line: #e2e8f0;
+  --dl-blue: #2563eb;
+}
+.dl-root .dl-badge-card .dl-btn:not(.dl-btn-primary) {
+  background: #fff;
+}
+:root[data-theme='dark'] .dl-root .dl-tip,
+:root:not([data-theme]) .dl-root .dl-tip {
+  background: rgba(250, 204, 21, 0.12);
+  border-color: rgba(250, 204, 21, 0.35);
+  color: #fde68a;
+}

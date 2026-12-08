@@ -31,4 +31,10 @@ export const tools = [
     icon: '⟲',
     blurb: 'Practice one reflection or rotation at a time: drag each vertex to where it lands, then check. Five in a row earns a badge.',
   },
+  {
+    slug: 'dilation-challenge',
+    name: 'Dilation Challenge',
+    icon: '⊕',
+    blurb: 'Practice dilations with whole-number and fraction scale factors: drag each vertex to where it lands, then check. Five in a row earns a badge.',
+  },
 ]
